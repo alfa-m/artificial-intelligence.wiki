@@ -6,11 +6,13 @@
 
 ## Where can I learn more about this?
 
-# Supervised learning
+# Supervised Learning
 ## Classification
 ## Regression
-## Forecasting
 
-# Unsupervised learning
+# Unsupervised Learning
 ## Clustering
 ## Association
+
+# Fuzzy Systems
+# Artificial Neural Networks
