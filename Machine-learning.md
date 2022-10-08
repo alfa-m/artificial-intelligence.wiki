@@ -1,4 +1,4 @@
-# MACHINE LEARNING
+# Introduction
 
 ## What is machine learning?
 
