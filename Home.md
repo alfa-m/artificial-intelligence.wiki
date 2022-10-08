@@ -4,6 +4,12 @@
 
 This wiki is intended to guide you through the repo content.
 
+
+***
+**:warning: WARNING: WIKI STILL UNDER CONSTRUCTION :warning:**
+***
+
+
 The techniques will be divided into folders, each one abording an AI topic.
 
 Since I am more acquainted with machine learning, it will be the first topic, but eventually, there will be some intelligent agent stuff here.
