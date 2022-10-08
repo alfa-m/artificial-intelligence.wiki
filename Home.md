@@ -1,4 +1,4 @@
-# INTRODUCTION
+# Introduction
 
 **Welcome to the artificial-intelligence wiki!**
 
